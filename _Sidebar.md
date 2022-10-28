@@ -1,3 +1,3 @@
 **Installation**
-* [Automatic](https://github.com/grammenoudis/LazyNvim/wiki/Install#automatic)
-* [Manual](https://github.com/grammenoudis/LazyNvim/wiki/Install#manual)
+* [Automatic](https://github.com/grammenoudis/LazyNvim/wiki/Installation#automatic)
+* [Manual](https://github.com/grammenoudis/LazyNvim/wiki/Installation#manual)
