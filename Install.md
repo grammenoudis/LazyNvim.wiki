@@ -1,6 +1,4 @@
-## Installation
-
-### Automatic
+## Automatic
 
 To **Install** neovim run this command:
 (make sure you have git and bash installed before running)
@@ -9,7 +7,7 @@ To **Install** neovim run this command:
 curl -s https://raw.githubusercontent.com/grammenoudis/LazyNvim/main/install.sh | bash -s
 ```
 
-### Manual
+## Manual
 
 Install it manually by:
 
